@@ -1,0 +1,15 @@
+name: LivingTribunalStaff
+version: '1.0'
+main: com.isaac.livingtribunalstaff.LivingTribunalStaff
+api-version: '1.21'
+author: Isaac
+description: Gives the Staff of the Living Tribunal - right-click to strike lightning where you're looking, 25s cooldown, left-click disabled.
+commands:
+  livingtribunalstaff:
+    description: Gives you the Staff of the Living Tribunal.
+    usage: /<command>
+    permission: livingtribunalstaff.give
+permissions:
+  livingtribunalstaff.give:
+    description: Allows use of /livingtribunalstaff
+    default: op
